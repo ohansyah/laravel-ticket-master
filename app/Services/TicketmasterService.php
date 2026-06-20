@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Http;
 class TicketmasterService
 {
     private string $apiKey;
+
     private string $baseUrl = 'https://app.ticketmaster.com/discovery/v2';
 
     public function __construct()
